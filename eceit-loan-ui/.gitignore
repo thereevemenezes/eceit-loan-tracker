@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+originial_app.py
+__pychache__/
+.venv/
+venv/
+*.db
+env/
